@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import Logo from "@/public/images/Logo-icon.png";
+import menuDot from "@/public/images/Menu-dot.svg";
 
 export default function Navbar() {
 
@@ -18,7 +19,10 @@ export default function Navbar() {
                     <div className="flex items-center gap-8">
                         <Link href="/">
                             <div className="flex items-center gap-2 overflow-hidden">
-                                <Image src={Logo} alt="Logo" className="object-cover w-8 h-8"/>
+                                <Image src={Logo} alt="Logo" className="object-cover w-8 h-8" />
+                                <h1 className="MetalMania text-4x1 tracking-wider">
+                                    Wave <span className="text-(--prim)">Cast</span>
+                                </h1>
                             </div>
                         </Link>
                     </div>
